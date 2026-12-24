@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/award-previews.BVx-hKm9.js","_astro/gsap.C2W12wA9.js"])))=>i.map(i=>d[i]);
+import{r as e,t}from"./preload-helper.kJMIFenn.js";var n=document.querySelector(`[data-awards]`);n&&e(async()=>(await t(async()=>{let{default:e}=await import(`./award-previews.BVx-hKm9.js`);return{default:e}},__vite__mapDeps([0,1]))).default(n),n);
