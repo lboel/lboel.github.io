@@ -1,1 +1,0 @@
-import{t as e}from"./walk-renderer.sQyeWRME.js";var t=document.querySelector(`[data-lab]`),n=t?.querySelector(`input`);if(t&&n){let r=e(t.querySelector(`svg`));t.querySelector(`.control`).hidden=!1;let i=()=>{let e=Number(n.value)/100;r(e),n.setAttribute(`aria-valuetext`,e<.02?`straight`:e>.98?`full circle`:`${n.value} percent of a circle`)};n.addEventListener(`input`,i),i()}

@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/steering.wLq8adef.js","_astro/gsap.C2W12wA9.js","_astro/ScrollTrigger.Dg2oAicK.js","_astro/walk-renderer.sQyeWRME.js"])))=>i.map(i=>d[i]);
+import{r as e,t}from"./preload-helper.kJMIFenn.js";var n=document.querySelector(`[data-steering]`);n&&e(async()=>(await t(async()=>{let{default:e}=await import(`./steering.wLq8adef.js`);return{default:e}},__vite__mapDeps([0,1,2,3]))).default(n),n);
